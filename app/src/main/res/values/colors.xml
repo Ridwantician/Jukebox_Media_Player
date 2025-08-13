@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colors i used in the layout directly -->
+    <color name="orange_faded">#FFA500</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Colors i used for switching the image buttons -->
+    <color name="gray_button">@android:color/darker_gray</color>
+    <color name="red_button">#FF4444</color>
+    <color name="green_button">#AAEE00</color>
+    <color name="blue_button">#2196F3</color>
+
+    <!-- Color i used in theme as "colorPrimaryVariant" -->
+    <color name="purple_deep">#3700B3</color>
+</resources>
